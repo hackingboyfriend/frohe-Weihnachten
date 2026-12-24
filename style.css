@@ -1,0 +1,70 @@
+
+body {background-image: url("bilder und videos/startseite.jpg");
+    background-size: cover;
+    min-height:100vh;margin: 0%;
+    color: white;
+    text-align: center;
+    font-family: minecraft-text;
+}
+img {width: 70%;}
+@font-face {
+    font-family: minecraft-text;
+    src: url("Schriftarten/Monocraft-ttf/Monocraft.ttf");}
+button {font-family: inherit;
+    color: white;
+    display: block;
+    margin:10px auto;
+    padding: 1%;
+    background-image: url("bilder und videos/button.png");
+    background-size: 100% 100%;
+    image-rendering: pixelated;
+    border: none;
+    width: 500px;
+    height: 50px;
+    }
+h1 {margin-bottom: 10%;
+    }
+
+.reihe {width: 500px;
+    display: flex;
+    margin: 10px auto;
+    gap: 10px;
+    margin-top: 5%;}
+button:hover {filter: brightness(1.3);
+   }
+.serverliste {background-image: url("bilder und videos/serverliste_hintergrund.png");
+    display: flex;
+    flex-direction: column;}
+.server p {margin: 0;}
+.server {display: flex;
+    margin: 10px auto;
+    justify-content: space-between;
+    text-align: left;
+    width: 500px;}
+.server_beschreibung {color: darkgray;}
+.server_adresse {color:gray;}
+.serverliste .reihe {margin-top: auto;}
+.balken {align-items: flex-end;
+    justify-content: flex-end;
+    gap: 3px;
+    display: flex;}
+.balken span {width: 3px;
+    background-color: greenyellow;}
+.balken span:nth-child(1) {height: 3px;}
+.balken span:nth-child(2) {height: 6px;}
+.balken span:nth-child(3) {height: 9px;}
+.balken span:nth-child(4) {height: 12px;}
+.balken span:nth-child(5) {height: 15px;}
+.wohnzimmer {width: 100% ;
+    height: 100vh;
+    object-fit: cover;
+    display: block;}
+.hinweis {position: fixed;
+    top: 50%;
+    left:   50%;
+    transform: translate(-50%, -50%);
+    padding: 1%;
+    background-color: brown;
+    border: 2px solid black;
+}
+.versteckt {display: none;}
