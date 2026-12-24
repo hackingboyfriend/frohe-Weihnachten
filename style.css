@@ -1,6 +1,5 @@
 
-body {background-image: url("bilder und videos/startseite.jpg");
-    background-size: cover;
+body {
     min-height:100vh;margin: 0%;
     color: white;
     text-align: center;
@@ -33,6 +32,7 @@ h1 {margin-bottom: 10%;
 button:hover {filter: brightness(1.3);
    }
 .serverliste {background-image: url("bilder und videos/serverliste_hintergrund.png");
+    background-size: cover;
     display: flex;
     flex-direction: column;}
 .server p {margin: 0;}
@@ -64,7 +64,17 @@ button:hover {filter: brightness(1.3);
     left:   50%;
     transform: translate(-50%, -50%);
     padding: 1%;
-    background-color: brown;
+    background-color: rgb(57, 43, 43);
     border: 2px solid black;
 }
 .versteckt {display: none;}
+.hintergrund-video {position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    z-index: -1;
+    filter: blur(3px);
+    transform: scale(1.05);
+}
